@@ -16,6 +16,7 @@ I slop stuff.
 - [batchWEBP](https://github.com/FuouM/batchWEBP) - Mass WEBP compress and converter.
 - [PVE - probable video editor](https://github.com/FuouM/probable-video-editor) - Agentic harness and engine for in-browser real time music videos.
 - [Lyric-Sync](https://github.com/FuouM/Lyric-Sync) - Harness and web app for syllable-level lyrics syncing. Sister library of PVE.
+- [swfkit](https://github.com/FuouM/swfkit) - Convert Flash videos and mod them.
 
 #### Inactive
 
